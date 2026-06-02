@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stack Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Stack Visualization</h1>
+
+        <div class="controls">
+            <input type="number" id="valueInput" placeholder="Enter value">
+            <button onclick="push()">Push</button>
+            <button onclick="popElement()">Pop</button>
+            <button onclick="peek()">Peek</button>
+        </div>
+
+        <h3 id="message"></h3>
+
+        <div id="stackContainer"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
